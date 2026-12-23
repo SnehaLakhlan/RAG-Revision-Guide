@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# environments and caches
+myenv/
+__pycache__/
+.pytest_cache/
+
+# big or personal data (rebuilt by the app)
+models/
+vector_db/
+audio/
+pdfs/
+transcripts/
+downloads/
+data/*
+!data/eval.json

@@ -1,0 +1,35 @@
+[
+  {"question": "Why do we randomly switch off neurons during training, and what problem does it solve?",
+   "lecture_has": ["dropout"]},
+
+  {"question": "How does normalizing the activations within each mini-batch help train deep networks?",
+   "lecture_has": ["batch normalization", "batch norm"]},
+
+  {"question": "How are the gradients for weights in the earlier layers of a feedforward network computed?",
+   "lecture_has": ["backpropagation"]},
+
+  {"question": "How does adding a fraction of the previous update make gradient descent move faster?",
+   "lecture_has": ["momentum"]},
+
+  {"question": "How do the gates in an LSTM help with vanishing gradients in recurrent networks?",
+   "lecture_has": ["lstm"]},
+
+  {"question": "Why does an autoencoder trained on corrupted inputs learn more robust features?",
+   "lecture_has": ["denoising"]},
+
+  {"question": "How does the skip-gram model learn word vectors from the surrounding words?",
+   "lecture_has": ["skip-gram", "skip gram", "word2vec"]},
+
+  {"question": "How does attention let the decoder focus on different input words at each step?",
+   "lecture_has": ["attention"]},
+
+  {"question": "What does the perceptron learning algorithm do when it misclassifies a point?",
+   "lecture_has": ["perceptron"]},
+
+  {"question": "How does the generator learn to fool the discriminator in adversarial training?",
+   "lecture_has": ["adversarial"]},
+
+  {"question": "How do I bake a chocolate cake?", "lecture_has": null},
+  {"question": "What is the capital of Australia?", "lecture_has": null},
+  {"question": "How do I change a car tyre?", "lecture_has": null}
+]
